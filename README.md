@@ -290,3 +290,8 @@ MIT.
 ---
 
 **ZshMap** — YAML, menu e Zsh no mesmo fluxo.
+
+## Testes
+
+`bash tests/functional.sh` roda o teste funcional; ele também roda antes de cada push.
+Para ativar o hook num clone novo: `git config core.hooksPath .githooks`.

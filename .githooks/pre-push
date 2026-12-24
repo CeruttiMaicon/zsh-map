@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Ativado com: git config core.hooksPath .githooks
+root="$(git rev-parse --show-toplevel)"
+# O hook herda variáveis do Git que confundem os testes.
+# shellcheck disable=SC2046
+unset $(git rev-parse --local-env-vars)
+exec bash "$root/tests/functional.sh"
